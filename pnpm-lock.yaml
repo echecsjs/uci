@@ -70,7 +70,7 @@ importers:
         specifier: ^8.60.0
         version: 8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2)
       vite:
-        specifier: ^8.0.10
+        specifier: ^8.4.1
         version: 8.4.1(@types/node@26.6.11)(yaml@2.9.1)
       vitest:
         specifier: ^5.0.0
