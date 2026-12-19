@@ -20,6 +20,7 @@ class NodeProcess extends EngineProcess {
     });
     // Node passes null (not undefined) as the exit code when the process
     // dies from a signal — map it to 0.
+    // eslint-disable-next-line unicorn/no-null -- Node passes null as the exit code when the process is killed by a signal
     this.#child.on('exit', (code: number | null) => {
       void this.emit('exit', code === null ? 0 : code);
     });
