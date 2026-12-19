@@ -117,14 +117,14 @@ class UCI {
     {
       config = {},
       process: engineProcess,
-      timeout,
+      timeout = TIMEOUT,
     }: {
       config?: Record<string, unknown>;
       process?: EngineProcess | (new (path: string) => EngineProcess);
       timeout?: number;
     } = {},
   ) {
-    this.#timeout = timeout ?? TIMEOUT;
+    this.#timeout = timeout;
     this.#config = config;
 
     const child =
